@@ -1,5 +1,8 @@
 package github.ryanocerou5.spaghetersadditions;
 
+import github.ryanocerou5.spaghetersadditions.init.BlockInit;
+import github.ryanocerou5.spaghetersadditions.init.CreativeTabInit;
+import github.ryanocerou5.spaghetersadditions.init.ItemInit;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -11,8 +14,8 @@ public class SpaghetersAdditionsMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
-
-		LOGGER.info("Hello Fabric world!");
+		CreativeTabInit.registerItemGroups();
+		ItemInit.registerModItems();
+		BlockInit.registerBlocks();
 	}
 }
