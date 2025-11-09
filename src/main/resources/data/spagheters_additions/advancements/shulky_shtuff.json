@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "spagheters_additions:shulk_ore"
+    },
+    "title": {
+      "translate": "advancements.shulky_shtuff.title"
+    },
+    "description": {
+      "translate": "advancements.shulky_shtuff.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "shulky_shtuff_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "spagheters_additions:deleted_mod_element"
+}

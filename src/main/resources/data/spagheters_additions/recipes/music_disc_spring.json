@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "tag": "forge:disc_template"
+  },
+  "addition": {
+    "tag": "minecraft:small_flowers"
+  },
+  "result": {
+    "item": "spagheters_additions:spring_roll"
+  }
+}

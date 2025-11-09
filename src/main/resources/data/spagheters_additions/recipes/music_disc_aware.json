@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "tag": "forge:disc_template"
+  },
+  "addition": {
+    "item": "spagheters_additions:opal_ingot"
+  },
+  "result": {
+    "item": "spagheters_additions:fleeting_awareness"
+  }
+}

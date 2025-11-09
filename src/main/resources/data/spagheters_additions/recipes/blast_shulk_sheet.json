@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "spagheters_additions:shulk_cluster"
+  },
+  "result": "spagheters_additions:shulk_sheet"
+}

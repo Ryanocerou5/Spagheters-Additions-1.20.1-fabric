@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "spagheters_additions:coin_pile",
+    "spagheters_additions:shulkertop",
+    "spagheters_additions:shulk_ore",
+    "spagheters_additions:block_of_opal",
+    "spagheters_additions:opal_ore"
+  ]
+}

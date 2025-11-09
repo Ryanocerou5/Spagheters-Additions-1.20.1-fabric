@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "spagheters_additions:block_of_opal"
+    }
+  ],
+  "result": {
+    "item": "spagheters_additions:opal_ingot",
+    "count": 9
+  }
+}

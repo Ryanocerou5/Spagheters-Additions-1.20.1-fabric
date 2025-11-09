@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "spagheters_additions:shulk_sheet"
+    }
+  },
+  "result": {
+    "item": "minecraft:shulker_shell",
+    "count": 1
+  }
+}

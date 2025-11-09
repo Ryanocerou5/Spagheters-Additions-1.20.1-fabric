@@ -25,8 +25,18 @@ public class BlockInit {
         return Registry.register(Registries.BLOCK, new Identifier(SpaghetersAdditionsMod.MOD_ID, name), block);
     }
 
-    public static final Block COIN_BLOCK = registerBlock("coin_block",
+        public static final Block COIN_PILE = registerBlock("coin_pile",
             new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK)));
+    public static final Block OPAL_ORE = registerBlock("opal_ore",
+            new Block(FabricBlockSettings.copyOf(Blocks.COAL_ORE)));
+    public static final Block BLOCK_OF_OPAL = registerBlock("block_of_opal",
+            new Block(FabricBlockSettings.copyOf(Blocks.DIAMOND_BLOCK)));
+    public static final Block EXCHANGE_TABLE = registerBlock("exchange_table",
+            new Block(FabricBlockSettings.copyOf(Blocks.FLETCHING_TABLE)));
+    public static final Block SHULK_ORE = registerBlock("shulk_ore",
+            new Block(FabricBlockSettings.copyOf(Blocks.END_STONE)));
+    public static final Block SHULKERTOP = registerBlock("shulkertop",
+            new Block(FabricBlockSettings.copyOf(Blocks.END_STONE)));
 
     public static void registerBlocks()
     {

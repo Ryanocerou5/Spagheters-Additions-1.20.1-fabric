@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "spagheters_additions:chocolate_milk"
+    },
+    "title": {
+      "translate": "advancements.simpy_drinky.title"
+    },
+    "description": {
+      "translate": "advancements.simpy_drinky.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "simpy_drinky_0": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "spagheters_additions:chocolate_milk"
+          ]
+        }
+      }
+    }
+  },
+  "parent": "spagheters_additions:spagheters_additions_root"
+}

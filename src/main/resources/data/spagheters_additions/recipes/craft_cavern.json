@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "tag": "forge:disc_template"
+  },
+  "addition": {
+    "item": "minecraft:pointed_dripstone"
+  },
+  "result": {
+    "item": "spagheters_additions:vr_cavern"
+  }
+}

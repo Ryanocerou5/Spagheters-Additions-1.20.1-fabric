@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "spagheters_additions:coin_pile"
+    }
+  ],
+  "result": {
+    "item": "spagheters_additions:coin",
+    "count": 9
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "spagheters_additions:opal_armour_helmet"
+    },
+    "title": {
+      "translate": "advancements.full_opal_armour.title"
+    },
+    "description": {
+      "translate": "advancements.full_opal_armour.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "full_opal_armour_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "spagheters_additions:finding_opal"
+}

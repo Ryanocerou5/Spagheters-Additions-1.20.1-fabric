@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "spagheters_additions:fleeting_awareness"
+    },
+    "title": {
+      "translate": "advancements.music_enjoyer.title"
+    },
+    "description": {
+      "translate": "advancements.music_enjoyer.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "music_enjoyer_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "spagheters_additions:finding_opal"
+}

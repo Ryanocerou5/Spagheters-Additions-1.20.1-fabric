@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "item": "minecraft:netherite_leggings"
+  },
+  "addition": {
+    "item": "spagheters_additions:opal_ingot"
+  },
+  "result": {
+    "item": "spagheters_additions:opal_armour_leggings"
+  }
+}

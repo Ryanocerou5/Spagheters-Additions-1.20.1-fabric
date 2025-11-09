@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "spagheters_additions:block_of_opal"
+    },
+    "title": {
+      "translate": "advancements.opal_block.title"
+    },
+    "description": {
+      "translate": "advancements.opal_block.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "opal_block_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "spagheters_additions:finding_opal"
+}
