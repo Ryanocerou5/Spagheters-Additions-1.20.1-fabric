@@ -15,6 +15,7 @@ public class CreativeTabInit {
             FabricItemGroup.builder().displayName(Text.translatable("itemGroup.coin"))
                     .icon(() -> new ItemStack(ItemInit.COIN)).entries((displayContext, entries) -> {
                         entries.add(ItemInit.COIN);
+                        entries.add(ItemInit.OPAL_DUST);
                         entries.add(BlockInit.COIN_BLOCK);
                     }).build());
 

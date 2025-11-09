@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "spagheters_additions:block/opal_ore",
+    "up": "spagheters_additions:block/opal_ore",
+    "north": "spagheters_additions:block/opal_ore",
+    "east": "spagheters_additions:block/opal_ore",
+    "south": "spagheters_additions:block/opal_ore",
+    "west": "spagheters_additions:block/opal_ore",
+    "particle": "spagheters_additions:block/opal_ore"
+  },
+  "render_type": "solid"
+}

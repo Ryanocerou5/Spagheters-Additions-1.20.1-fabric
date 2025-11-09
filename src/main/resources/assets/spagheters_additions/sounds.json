@@ -1,0 +1,69 @@
+{
+  "coins": {
+    "subtitle": "subtitles.coins",
+    "sounds": [
+      {
+        "name": "spagheters_additions:bag-of-coins-a-www.fesliyanstudios.com_online-audio-converter.com",
+        "stream": false
+      }
+    ]
+  },
+  "aware": {
+    "sounds": [
+      {
+        "name": "spagheters_additions:music_disc_aware",
+        "stream": true
+      }
+    ]
+  },
+  "droopy": {
+    "sounds": [
+      {
+        "name": "spagheters_additions:music_disc_droopy",
+        "stream": true
+      }
+    ]
+  },
+  "spring": {
+    "sounds": [
+      {
+        "name": "spagheters_additions:music_disc_spring",
+        "stream": true
+      }
+    ]
+  },
+  "cavern": {
+    "sounds": [
+      {
+        "name": "spagheters_additions:music_disc_cavern",
+        "stream": true
+      }
+    ]
+  },
+  "fart": {
+    "sounds": [
+      {
+        "name": "spagheters_additions:bean_fart",
+        "stream": false
+      }
+    ]
+  },
+  "minion.death": {
+    "subtitle": "subtitles.minion.death",
+    "sounds": [
+      {
+        "name": "spagheters_additions:minion_death",
+        "stream": false
+      }
+    ]
+  },
+  "minion.living": {
+    "subtitle": "subtitles.minion.living",
+    "sounds": [
+      {
+        "name": "spagheters_additions:minion_living",
+        "stream": false
+      }
+    ]
+  }
+}

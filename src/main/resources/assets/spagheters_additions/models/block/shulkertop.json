@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "spagheters_additions:block/end_stone",
+    "up": "spagheters_additions:block/shulkertop_top",
+    "north": "spagheters_additions:block/shulkertop_side_2",
+    "east": "spagheters_additions:block/shulkertop_side_2",
+    "south": "spagheters_additions:block/shulkertop_side_2",
+    "west": "spagheters_additions:block/shulkertop_side_2",
+    "particle": "spagheters_additions:block/end_stone"
+  },
+  "render_type": "solid"
+}

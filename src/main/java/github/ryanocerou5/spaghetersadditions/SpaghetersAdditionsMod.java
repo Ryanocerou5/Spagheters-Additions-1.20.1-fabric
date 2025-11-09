@@ -9,7 +9,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public class SpaghetersAdditionsMod implements ModInitializer {
-	public static final String MOD_ID = "spaghetersadditions";
+	public static final String MOD_ID = "spagheters_additions";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	@Override

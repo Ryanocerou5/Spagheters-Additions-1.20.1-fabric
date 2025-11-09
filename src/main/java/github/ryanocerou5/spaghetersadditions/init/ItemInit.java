@@ -18,4 +18,5 @@ public class ItemInit {
     }
 
     public static final Item COIN = registerItem("coin", new Item(new FabricItemSettings()));
+    public static final Item OPAL_DUST = registerItem("opal_dust", new Item(new FabricItemSettings()));
 }

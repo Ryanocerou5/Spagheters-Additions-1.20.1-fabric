@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "spagheters_additions:block/shulk_ore_2",
+    "up": "spagheters_additions:block/shulk_ore_2",
+    "north": "spagheters_additions:block/shulk_ore_2",
+    "east": "spagheters_additions:block/shulk_ore_2",
+    "south": "spagheters_additions:block/shulk_ore_2",
+    "west": "spagheters_additions:block/shulk_ore_2",
+    "particle": "spagheters_additions:block/shulk_ore_2"
+  },
+  "render_type": "solid"
+}

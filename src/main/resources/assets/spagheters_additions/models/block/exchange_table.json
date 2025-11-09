@@ -1,0 +1,9 @@
+{
+  "parent": "spagheters_additions:custom/exchange_table",
+  "textures": {
+    "all": "spagheters_additions:block/exchange_table_2",
+    "particle": "spagheters_additions:block/oak_planks",
+    "2": "spagheters_additions:block/exchange_table"
+  },
+  "render_type": "solid"
+}

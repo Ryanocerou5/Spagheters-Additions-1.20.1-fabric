@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "spagheters_additions:block/coin_block_top",
+    "up": "spagheters_additions:block/coin_block_top",
+    "north": "spagheters_additions:block/coin_block_side",
+    "east": "spagheters_additions:block/coin_block_side",
+    "south": "spagheters_additions:block/coin_block_side",
+    "west": "spagheters_additions:block/coin_block_side",
+    "particle": "spagheters_additions:block/coin_block_top"
+  },
+  "render_type": "solid"
+}
