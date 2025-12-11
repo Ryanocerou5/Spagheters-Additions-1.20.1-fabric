@@ -1,5 +1,6 @@
 package github.ryanocerou5.spaghetersadditions.material;
 
+import github.ryanocerou5.spaghetersadditions.SpaghetersAdditionsMod;
 import github.ryanocerou5.spaghetersadditions.init.ItemInit;
 import net.minecraft.item.ArmorItem;
 import net.minecraft.item.ArmorMaterial;
@@ -10,11 +11,11 @@ import net.minecraft.sound.SoundEvents;
 import java.util.function.Supplier;
 
 public enum ModArmorMaterials implements ArmorMaterial {
-    OPAL("opal", 40, new int[]{3, 6, 8, 3}, 18,
-            SoundEvents.ITEM_ARMOR_EQUIP_DIAMOND, 3.0F, 0.1F,
+    OPAL("opal", 45, new int[]{3, 8, 6, 3}, 18,
+            SoundEvents.ITEM_ARMOR_EQUIP_DIAMOND, 4.0F, 0.2F,
             () -> Ingredient.ofItems(ItemInit.OPAL_INGOT));
 
-    private static final int[] BASE_DURABILITY = new int[]{13, 15, 16, 11};
+    private static final int[] BASE_DURABILITY = new int[]{11, 16, 15, 13};
 
     private final String name;
     private final int durabilityMultiplier;
@@ -40,41 +41,41 @@ public enum ModArmorMaterials implements ArmorMaterial {
 
     @Override
     public int getDurability(ArmorItem.Type type) {
-        return BASE_DURABILITY[type.getEquipmentSlot().getEntitySlotId()] * durabilityMultiplier;
+        return BASE_DURABILITY[type.ordinal()] * this.durabilityMultiplier;
     }
 
     @Override
     public int getProtection(ArmorItem.Type type) {
-        return protectionAmounts[type.getEquipmentSlot().getEntitySlotId()];
+        return protectionAmounts[type.ordinal()];
     }
 
     @Override
     public int getEnchantability() {
-        return enchantability;
+        return this.enchantability;
     }
 
     @Override
     public SoundEvent getEquipSound() {
-        return equipSound;
+        return this.equipSound;
     }
 
     @Override
     public Ingredient getRepairIngredient() {
-        return repairIngredient.get();
+        return this.repairIngredient.get();
     }
 
     @Override
     public String getName() {
-        return name;
+        return SpaghetersAdditionsMod.MOD_ID + ":" + this.name;
     }
 
     @Override
     public float getToughness() {
-        return toughness;
+        return this.toughness;
     }
 
     @Override
     public float getKnockbackResistance() {
-        return knockbackResistance;
+        return this.knockbackResistance;
     }
 }

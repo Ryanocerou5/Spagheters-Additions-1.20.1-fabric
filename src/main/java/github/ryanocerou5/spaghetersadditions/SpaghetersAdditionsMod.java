@@ -1,8 +1,6 @@
 package github.ryanocerou5.spaghetersadditions;
 
-import github.ryanocerou5.spaghetersadditions.init.BlockInit;
-import github.ryanocerou5.spaghetersadditions.init.CreativeTabInit;
-import github.ryanocerou5.spaghetersadditions.init.ItemInit;
+import github.ryanocerou5.spaghetersadditions.init.*;
 import github.ryanocerou5.spaghetersadditions.world.gen.ModWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
@@ -18,6 +16,8 @@ public class SpaghetersAdditionsMod implements ModInitializer {
 		CreativeTabInit.registerItemGroups();
 		ItemInit.registerModItems();
 		BlockInit.registerBlocks();
+		ScreenHandlerInit.registerScreenHandlers();
+		VillagerInit.registerVillagers();
 
 		ModWorldGeneration.generateModWorldGen();
 	}
