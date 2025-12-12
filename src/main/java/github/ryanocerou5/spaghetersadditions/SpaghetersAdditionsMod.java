@@ -18,6 +18,7 @@ public class SpaghetersAdditionsMod implements ModInitializer {
 		BlockInit.registerBlocks();
 		ScreenHandlerInit.registerScreenHandlers();
 		VillagerInit.registerVillagers();
+		CustomTradeInit.registerCustomTrades();
 
 		ModWorldGeneration.generateModWorldGen();
 	}

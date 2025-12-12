@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "spagheters_additions:shulkologist"
+    {
+      "id": "spagheters_additions:shulk_poi",
+      "required": false
+    }
   ]
 }
