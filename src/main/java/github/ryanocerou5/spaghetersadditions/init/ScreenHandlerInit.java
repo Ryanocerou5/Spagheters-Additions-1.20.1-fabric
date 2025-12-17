@@ -12,7 +12,7 @@ public class ScreenHandlerInit {
     public static final ScreenHandlerType<ExchangeTableScreenHandler> EXCHANGE_TABLE_SCREEN_HANDLER =
             Registry.register(
                     Registries.SCREEN_HANDLER,
-                    new Identifier("yourmodid", "dummy_screen"),
+                    new Identifier(SpaghetersAdditionsMod.MOD_ID, "exchange_table"),
                     new ScreenHandlerType<>(ExchangeTableScreenHandler::new, FeatureSet.empty())
             );
 

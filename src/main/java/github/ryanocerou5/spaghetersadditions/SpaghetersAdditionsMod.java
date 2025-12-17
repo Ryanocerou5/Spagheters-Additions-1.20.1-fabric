@@ -1,9 +1,11 @@
 package github.ryanocerou5.spaghetersadditions;
 
+import github.ryanocerou5.spaghetersadditions.entity.MinionEntity;
 import github.ryanocerou5.spaghetersadditions.init.*;
 import github.ryanocerou5.spaghetersadditions.world.gen.ModWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -21,5 +23,7 @@ public class SpaghetersAdditionsMod implements ModInitializer {
 		CustomTradeInit.registerCustomTrades();
 
 		ModWorldGeneration.generateModWorldGen();
+
+		FabricDefaultAttributeRegistry.register(EntityInit.MINION, MinionEntity.createMinionAttributes());
 	}
 }
