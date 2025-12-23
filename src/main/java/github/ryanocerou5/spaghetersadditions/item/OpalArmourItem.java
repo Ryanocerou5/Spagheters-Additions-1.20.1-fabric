@@ -2,6 +2,7 @@ package github.ryanocerou5.spaghetersadditions.item;
 
 import com.google.common.collect.ImmutableMap;
 import github.ryanocerou5.spaghetersadditions.material.ModArmorMaterials;
+import net.minecraft.block.Blocks;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.effect.StatusEffects;
@@ -33,7 +34,7 @@ public class OpalArmourItem extends ArmorItem {
     @Override
     public void inventoryTick(ItemStack stack, World world, Entity entity, int slot, boolean selected) {
         if(!world.isClient()) {
-            if(entity instanceof PlayerEntity player && hasFullSuitOfArmorOn(player)) {
+            if(entity instanceof PlayerEntity player && hasFullSuitOfArmorOn(player) && world.getBlockState(player.getBlockPos()).getBlock() == Blocks.WATER) {
                 evaluateArmorEffects(player);
             }
         }

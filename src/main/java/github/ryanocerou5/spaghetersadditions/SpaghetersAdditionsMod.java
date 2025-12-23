@@ -6,6 +6,7 @@ import github.ryanocerou5.spaghetersadditions.world.gen.ModWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
+import net.minecraft.entity.passive.VillagerEntity;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -21,9 +22,10 @@ public class SpaghetersAdditionsMod implements ModInitializer {
 		ScreenHandlerInit.registerScreenHandlers();
 		VillagerInit.registerVillagers();
 		CustomTradeInit.registerCustomTrades();
+		SoundEventInit.registerSoundEvents();
 
 		ModWorldGeneration.generateModWorldGen();
 
-		FabricDefaultAttributeRegistry.register(EntityInit.MINION, MinionEntity.createMinionAttributes());
+		FabricDefaultAttributeRegistry.register(EntityInit.MINION, VillagerEntity.createVillagerAttributes());
 	}
 }

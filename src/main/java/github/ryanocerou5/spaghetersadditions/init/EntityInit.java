@@ -14,6 +14,6 @@ public class EntityInit {
 
     public static final EntityType<MinionEntity> MINION = Registry.register(Registries.ENTITY_TYPE,
             new Identifier(SpaghetersAdditionsMod.MOD_ID,  "minion"),
-            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, MinionEntity::new).dimensions(EntityDimensions.fixed(1, 1))
+            FabricEntityTypeBuilder.create(SpawnGroup.CREATURE, MinionEntity::new).dimensions(EntityDimensions.fixed(0.5f, 1))
                     .build());
 }

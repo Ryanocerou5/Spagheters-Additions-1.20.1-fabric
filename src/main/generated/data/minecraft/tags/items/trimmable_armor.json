@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "spagheters_additions:opal_armour_helmet",
+    "spagheters_additions:opal_armour_chestplate",
+    "spagheters_additions:opal_armour_leggings",
+    "spagheters_additions:opal_armour_boots"
+  ]
+}
