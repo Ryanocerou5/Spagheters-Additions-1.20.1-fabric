@@ -1,8 +1,6 @@
 package github.ryanocerou5.spaghetersadditions;
 
-import github.ryanocerou5.spaghetersadditions.entity.MinionEntity;
 import github.ryanocerou5.spaghetersadditions.init.*;
-import github.ryanocerou5.spaghetersadditions.world.gen.ModWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
@@ -23,8 +21,6 @@ public class SpaghetersAdditionsMod implements ModInitializer {
 		VillagerInit.registerVillagers();
 		CustomTradeInit.registerCustomTrades();
 		SoundEventInit.registerSoundEvents();
-
-		ModWorldGeneration.generateModWorldGen();
 
 		FabricDefaultAttributeRegistry.register(EntityInit.MINION, VillagerEntity.createVillagerAttributes());
 	}
